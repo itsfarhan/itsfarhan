@@ -5,7 +5,7 @@
 <sub>CLOUD NATIVE ENGINEER &nbsp;·&nbsp; AWS COMMUNITY BUILDER &nbsp;·&nbsp; CNCF CONTRIBUTOR</sub>
 
 # Farhan Ahmed
-
+<!--
 *Four years building cloud native infrastructure — Kubernetes, AWS, security pipelines, GitOps, observability. Top-5 contributor to a CNCF project. Now learning how LLMs and agentic systems fit into the infrastructure layer. I build things that hold up.*
 
 </div>
@@ -16,12 +16,12 @@
 
 | Based in | Experience | Exploring |
 |:---:|:---:|:---:|
-| India · open to remote | 4+ yrs · cloud infra, DevOps, security | LLMs · RAG · agentic AI · MLOps |
+| India · open to remote | 4+ yrs · cloud infra, DevOps, security | IAM, LLMs · RAG · agentic AI · MLOps |
 
 </div>
 
 ---
-
+-->
 ## Proof of work
 
 **Top-5 Contributor — k8gb · CNCF** &nbsp;`OSS · ongoing`  
@@ -45,9 +45,9 @@ Full-stack gRPC service in Go with Protobuf API, HTTP frontend, interface-based 
 ## Currently
 
 ```
-working on  →  cloud native infra · Kubernetes · AWS
+working on  →  Identity Access Management
 contributing →  k8gb (CNCF)
-learning    →  LLMs · RAG · agentic AI · MCP · vector retrieval
+learning    →  IAM · LLMs · RAG · agentic AI · MCP · vector retrieval
 writing     →  notes.farhanahmed.pro
 ```
 

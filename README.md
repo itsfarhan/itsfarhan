@@ -1,36 +1,30 @@
-# Farhan Ahmed
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/hero-phone.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/hero.png">
+  <source media="(max-width: 600px)" srcset="assets/profile/hero-phone.webp">
+  <img src="assets/profile/hero.webp" width="100%" alt="I take products from zero to working. A zero rolls in and becomes the O in WORKING.">
+</picture>
+</p>
 
-**I take products from zero to working.** Product, engineering and open source.
+**I'm a product-minded engineer.** I build products from zero, and I turn complex ideas into simple stories.
 
-I'm the founding engineer at a stealth startup and the first official Contributor to [k8gb](https://github.com/k8gb-io/k8gb), the CNCF project that keeps apps online when a region or cloud fails.
+### Keymate: engineering, research and marketing
 
-## Work I'm proud of
+Keymate is where my work grew beyond code. It's an identity and access platform, and I worked directly with the CTO and the Head of Marketing.
 
-**A product from zero, at a stealth startup**\
-As the only engineer, I built a 23-screen mobile app, its backend and 331 automated tests in 5 weeks.
+- Turned complex research into simple stories for stakeholders and audiences
+- Showed the company where it could win as AI agents spread: controlling what an agent is allowed to do
+- Rebuilt [keymate.io](https://keymate.io) side by side with marketing and launched it on the planned date
+- Made a complex product easier to learn by taking its docs from 61% to 93% written
+- Got engineering and marketing reviewing every blog post together, through a process I designed and ran
 
-**The new [k8gb.io](https://www.k8gb.io)**\
-I redesigned the site around a globe where you can take down a cluster and watch traffic move to a healthy one.
+### Stealth startup: founding engineer
 
-**6 of 6 security badges for k8gb**\
-I led the project through the CNCF and OpenSSF Security Slam. Only 12 of 30 projects earned them all. [Here's how we did it](https://www.k8gb.io/latest/blog/2026/12/04/k8gb-security-slam-fall-2026/).
+I'm the only engineer. I built a 23-screen ordering app and its backend from zero in 5 weeks, and caught a licensing problem in the original plan early enough to refocus the first release.
 
-**Failover that covers every service**\
-I fixed multi-service failover in Go, which unblocked a user's move to k8gb. It's one of my [50+ merged PRs](https://github.com/search?q=org%3Ak8gb-io+is%3Apr+author%3Aitsfarhan+is%3Amerged&type=pullrequests).
+### k8gb: open source (CNCF)
 
-**[keymate.io](https://keymate.io)**\
-I rebuilt the site in Next.js with 22 new pages, and it launched on schedule.
+[k8gb](https://github.com/k8gb-io/k8gb) keeps apps online when a region or cloud goes down. I'm its first official Contributor, with [50+ merged PRs](https://github.com/search?q=org%3Ak8gb-io+is%3Apr+author%3Aitsfarhan+is%3Amerged&type=pullrequests). I redesigned [k8gb.io](https://www.k8gb.io), led the project to all 6 security badges, and wrote its [beginner's guide](https://www.k8gb.io/latest/blog/2026/03/22/k8gb-local-setup-beginners-guide/).
 
-## Writing
-
-- [A policy change that ships like code](https://keymate.io/blog/policy-lifecycle)
-- [A beginner-friendly guide to k8gb local setup](https://www.k8gb.io/latest/blog/2026/03/22/k8gb-local-setup-beginners-guide/)
-- Technical reviewer of [Kubernetes Autoscaling with KEDA and Karpenter](https://www.packtpub.com/en-in/product/kubernetes-autoscaling-9781836643821) (Packt)
-
-## What I build with
-
-TypeScript, React, React Native, Next.js, Java, Spring Boot, Go, Python, PostgreSQL, Kubernetes, AWS, Terraform
-
-## Say hello
-
-[LinkedIn](https://www.linkedin.com/in/itsfarhan) · [X](https://x.com/pingfarhan) · [Bluesky](https://bsky.app/profile/itsfarhan.bsky.social)
+[Read my writing](https://keymate.io/blog/policy-lifecycle) · [LinkedIn](https://www.linkedin.com/in/itsfarhan) · [X](https://x.com/pingfarhan) · [Bluesky](https://bsky.app/profile/itsfarhan.bsky.social)
